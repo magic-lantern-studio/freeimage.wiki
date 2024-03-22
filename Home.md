@@ -10,4 +10,4 @@ This version of FreeImage should work independently of Magic Lantern and may be 
 
 # Build Instructions
 
-TBD
+To build FreeImage for the Linux platform, follow the [Freeimage Build Instructions for Linux](https://github.com/magic-lantern-studio/freeimage/wiki/FreeImage-Build-Instructions-for-Linux) wiki page.
