@@ -3,14 +3,17 @@ This page describes how to build FreeImage for the Linux platform.
 # Download the Source
 
 ~~~~~
-git clone --branch magiclantern 
+git clone --branch magiclantern git@github.com:magic-lantern-studio/freeimage.git freeimage
 ~~~~~
+
+The source tree will be cloned into the _freeimage_ directory. Also, the branch will be set to _magiclantern_, bringing in all the modifications made to support the Magic Lantern projects.
 
 # Build and Install the Source
 
 To install FreeImage, follow the instructions in the README.linux file distributed with the FreeImage package. Essentially, the instructions are:
 
 ~~~~~
+cd freeimage
 make
 sudo make install
 ~~~~~
