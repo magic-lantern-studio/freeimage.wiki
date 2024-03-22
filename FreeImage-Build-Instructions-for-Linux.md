@@ -6,6 +6,8 @@ This page describes how to build FreeImage for the Linux platform.
 git clone --branch magiclantern 
 ~~~~~
 
+# Build and Install the Source
+
 To install FreeImage, follow the instructions in the README.linux file distributed with the FreeImage package. Essentially, the instructions are:
 
 ~~~~~
