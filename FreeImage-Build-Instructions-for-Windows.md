@@ -14,4 +14,4 @@ To build FreeImage for the Windows 11 platform, use the **FreeImage.vs2022.sln**
 Upon success, the Release and Debug versions of the library will be found in the **Dist** directory.
 
 >[!Note]
-> Set the **FREEMIMAGEDI** environment variable to this **Dist** directory.
+> Set the **FREEIMAGEDIR** environment variable to this **Dist** directory.
