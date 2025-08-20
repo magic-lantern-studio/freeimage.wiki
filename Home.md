@@ -1,4 +1,4 @@
-# Welcome to the FreeImage wiki.
+# Welcome to the FreeImage wiki
 
 FreeImage is an Open Source library project for developers who would like to support popular graphics image formats like PNG, BMP, JPEG, TIFF and others as needed by today's multimedia applications. FreeImage is easy to use, fast, multi-threading safe, and cross-platform (works with Windows, Linux and Mac OS X).
 
