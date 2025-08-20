@@ -10,4 +10,7 @@ This version of FreeImage should work independently of Magic Lantern and may be 
 
 # Build Instructions
 
-To build FreeImage for the Linux platform, follow the [Freeimage Build Instructions for Linux](https://github.com/magic-lantern-studio/freeimage/wiki/FreeImage-Build-Instructions-for-Linux) wiki page.
+To build FreeImage, use the following instructions for the appropriate platform:
+
+* Linux platform: [Freeimage Build Instructions for Linux](https://github.com/magic-lantern-studio/freeimage/wiki/FreeImage-Build-Instructions-for-Linux) wiki page.
+* Windows 11 platfomr: [Freeimage Build Instructions for Windows](https://github.com/magic-lantern-studio/freeimage/wiki/FreeImage-Build-Instructions-for-Windows) wiki page
